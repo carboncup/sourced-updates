@@ -2,6 +2,13 @@
 
 Only what's updated. No code, no roadmap — just the changes shipped to sourced.
 
+## 2026-12-18
+
+### Source published + preview tidy-up
+
+- **Source code is now public.** The full app — React client, Cloudflare Worker API, D1 schema and setup guide — lives at **github.com/ejay-ddev/sourced**.
+- **UI preview tidied.** Removed the local preview address and update-log link from the bottom of the preview.
+
 ## 2026-12-17
 
 ### Monochrome redesign + light, dark and system themes
