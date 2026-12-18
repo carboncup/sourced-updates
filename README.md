@@ -4,9 +4,15 @@ Only what's updated. No code, no roadmap — just the changes shipped to sourced
 
 ## 2026-12-18
 
+### Minimal landing
+
+- **Top ticker banner removed.** The scrolling `No ads` strip is gone, so the landing page opens straight from the header into the hero.
+- **Unused ticker styles removed.** Dropped the marquee animation and its reduced-motion rule from the stylesheet.
+- **Links point to the renamed account.** Repo links now use **github.com/carboncup**.
+
 ### Source published + preview tidy-up
 
-- **Source code is now public.** The full app — React client, Cloudflare Worker API, D1 schema and setup guide — lives at **github.com/ejay-ddev/sourced**.
+- **Source code is now public.** The full app — React client, Cloudflare Worker API, D1 schema and setup guide — lives at **github.com/carboncup/sourced**.
 - **UI preview tidied.** Removed the local preview address and update-log link from the bottom of the preview.
 
 ## 2026-12-17
