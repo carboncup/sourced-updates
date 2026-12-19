@@ -2,6 +2,16 @@
 
 Only what's updated. No code, no roadmap — just the changes shipped to sourced.
 
+## 2026-12-19
+
+### Members-only access
+
+- **sourced. now requires an account.** The marketing landing page is gone: signed-out visitors land on sign-in, and every app route returns them to where they were headed after signing in.
+- **All content APIs are gated.** Feeds, explore, search, brands, profiles, collections, notifications, saved posts, uploads and admin endpoints return 401 without an active session; suspended or banned sessions get 403.
+- **Uploaded images are private too.** `/api/images/*` requires a member session and is privately cached after the check.
+- **Public surface reduced to essentials.** Only sign-in, registration, the session lookup, runtime config and health stay public. The site sends `noindex, nofollow` and `robots.txt` disallows all crawling.
+- **Auth pages tidied.** Removed the redundant back-to-home link and kept the theme switch.
+
 ## 2026-12-18
 
 ### Minimal landing
